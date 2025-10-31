@@ -62,8 +62,11 @@ npm run build
 
 # Preview the production build
 npm run preview
+💡 Make sure you have Node.js and npm installed before running these commands.
 
-Folder Structure
+🗂️ Folder Structure
+php
+Copy code
 V-Bakery-landing-page/
 │
 ├── public/              # Static assets (images, icons)
@@ -72,8 +75,8 @@ V-Bakery-landing-page/
 ├── tailwind.config.js   # Tailwind CSS configuration
 ├── vite.config.js       # Vite configuration
 └── README.md
+```
 💬 Usage
-
 Open your browser and visit the local server (usually http://localhost:5173)
 
 Customize the text, images, and colors to match your bakery’s brand
@@ -81,7 +84,6 @@ Customize the text, images, and colors to match your bakery’s brand
 Deploy your site using GitHub Pages or Netlify for free
 
 🧑‍💻 Contributing
-
 Contributions are welcome!
 If you’d like to improve this project, follow these steps:
 
@@ -96,12 +98,9 @@ Push to your branch – git push origin feature/new-feature
 Open a Pull Request
 
 🪪 License
-
 This project is licensed under the MIT License — feel free to use, modify, and share.
-
 📬 Contact
 
 👤 Author: Rupesh Sahu
-
 📧 Email: (Add your email here)
 🌍 GitHub: github.com/Rupeshsahu702
